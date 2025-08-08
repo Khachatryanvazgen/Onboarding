@@ -1,0 +1,12 @@
+telegram:
+  commands:
+    - command: /start
+      description: Get a welcome message
+    - command: /mydata
+      description: Get your data stored
+    - command: /deletedata
+      description: Delete my data
+    - command: /help
+      description: Info how to use this bot
+    - command: /setting
+      description: Set your preferences
